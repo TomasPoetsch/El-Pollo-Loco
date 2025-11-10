@@ -26,16 +26,16 @@ function createButton() {
   return btn;
 }
 
-function addHoverEffects(btn) {
-  btn.addEventListener('mouseenter', () => {
-    btn.style.transform = 'scale(1.05)';
-    btn.style.boxShadow = '0px 8px 12px rgba(0, 0, 0, 0.4)';
-  });
-  btn.addEventListener('mouseleave', () => {
-    btn.style.transform = 'scale(1)';
-    btn.style.boxShadow = '0px 4px 6px rgba(0, 0, 0, 0.3)';
-  });
-}
+  function addHoverEffects(btn) {
+    btn.addEventListener('mouseenter', () => {
+      btn.style.transform = 'scale(1.05)';
+      btn.style.boxShadow = '0px 8px 12px rgba(0, 0, 0, 0.4)';
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.transform = 'scale(1)';
+      btn.style.boxShadow = '0px 4px 6px rgba(0, 0, 0, 0.3)';
+    });
+  }
 
 function addButtonClick(btn, callback) {
   btn.addEventListener('click', () => {

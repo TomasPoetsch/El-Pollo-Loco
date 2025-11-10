@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <link rel="icon" type="image/png" href="img/img_pollo_locco/img/2_character_pepe/1_idle/idle/I-1.png" />
+  <link rel="stylesheet" href="style.css" />
+  <title>El Pollo Loco</title>
+  <script src="models/start-screen.js"></script>
+  <script src="models/endscreen.js"></script>
+  <script src="models/drawable-object.class.js"></script>
+  <script src="models/movable-object.class.js"></script>
+  <script src="models/character.class.js"></script>
+  <script src="models/chicken.class.js"></script>
+  <script src="models/cloud.class.js"></script>
+  <script src="models/status-bar-health.class.js"></script>
+  <script src="models/status-bar-coin.class.js"></script>
+  <script src="models/status-bar-bottle.class.js"></script>
+  <script src="models/bottle.class.js"></script>
+  <script src="models/coin.class.js"></script>
+  <script src="models/world.class.js"></script>
+  <script src="models/background-object.class.js"></script>
+  <script src="models/keyboard.class.js"></script>
+  <script src="models/level.class.js"></script>
+  <script src="models/throwable-object.class.js"></script>
+  <script src="models/endboss.class.js"></script>
+  <script src="levels/level1.js"></script>
+
+
+</head>
+
+<body>
+  <h1>El Pollo Loco</h1>
+  <canvas id="canvas" width="720" height="480"></canvas>
+  <div style="margin-top: 20px; font-family: Arial, sans-serif; font-size: 16px;">
+    <div id="game-over-container" style="display: none; text-align: center; margin-top: 20px;">
+  <button id="try-again-btn" style="font-size: 20px; padding: 10px 20px;">Try again</button>
+</div>
+
+    <h2>Steuerung</h2>
+    <ul>
+      <li><strong>Run:</strong> WASD or Arrow keys</li>
+      <li><strong>Jump:</strong> Space , W or Arrow keys</li>
+      <li><strong>Throwing bottles:</strong> T</li>
+      <li><strong>Fullscreen on/off:</strong> F11</li>
+      <li><strong>Background Music start/stop:</strong> M</li>
+    </ul>
+  </div>
+</body>
+
+</html>

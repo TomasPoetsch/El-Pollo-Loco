@@ -8,7 +8,7 @@ function init() {
 
 
     world.level.enemies.forEach(enemy => {
-        if (enemy instanceof Chicken) {
+           if (enemy instanceof Chicken || enemy instanceof MiniChicken) {
             enemy.startAnimation(); 
         }
     });

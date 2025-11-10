@@ -9,6 +9,13 @@ const level1 = new Level(
     new Chicken(),
     new Chicken(),
     new Chicken(),
+    new MiniChicken(),
+    new MiniChicken(),
+    new MiniChicken(),
+    new MiniChicken(),
+    new MiniChicken(),
+    new MiniChicken(),
+    new MiniChicken(),
     new Endboss()
   ],
   [
@@ -85,7 +92,7 @@ const level1 = new Level(
     new Coin(4300),
     new Coin(4500)
   ],
-  
+
   [
     new Bottle(500),
     new Bottle(1000),

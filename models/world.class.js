@@ -73,7 +73,7 @@ checkEnemyCollisions() {
         if (enemy instanceof Endboss) {
             this.checkThrowableObjectCollisions(enemy);
             this.handleEndbossCollision(enemy);
-        } else if (enemy instanceof Chicken) {
+        } else if (enemy instanceof Chicken || enemy instanceof MiniChicken) {
             this.handleChickenCollision(enemy);
         }
     });
